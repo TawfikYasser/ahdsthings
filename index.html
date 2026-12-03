@@ -1,0 +1,1733 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جهاز عهد 💍 | قائمة جهاز العروسة من الألف للياء</title>
+
+  <!-- Google Fonts: Cairo & Amiri for elegant Arabic typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,700;1,700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'sans-serif'],
+            serif: ['Amiri', 'serif'],
+          },
+          colors: {
+            blush: {
+              50: '#FFF8FA',
+              100: '#FDF2F8',
+              200: '#FCE7F3',
+              300: '#FBCFE8',
+              400: '#F472B6',
+              500: '#EC4899',
+              600: '#DB2777',
+              700: '#BE185D',
+            },
+            rosegold: {
+              100: '#FDE8E8',
+              300: '#F8B4B4',
+              500: '#E07A8C',
+              600: '#C85A6E',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- html2pdf.js for direct Arabic PDF generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #FFF8FA 0%, #FDF2F8 50%, #FFF5F7 100%);
+      color: #374151;
+      overflow-x: hidden;
+    }
+
+    .font-bridal {
+      font-family: 'Amiri', serif;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FDF2F8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #F472B6;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #DB2777;
+    }
+
+    /* Hide scrollbar for horizontal category pills */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Circular progress ring animation */
+    .progress-ring-circle {
+      transition: stroke-dashoffset 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+    }
+
+    /* Soft floral card pattern */
+    .bridal-hero-bg {
+      background-color: #ffffff;
+      background-image:
+        radial-gradient(circle at 10% 20%, rgba(251, 207, 232, 0.35) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(244, 114, 182, 0.2) 0%, transparent 45%);
+    }
+
+    /* Print fallback styling */
+    @media print {
+      body {
+        background: #ffffff !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-break-inside {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-16 selection:bg-pink-200 selection:text-pink-900">
+
+  <!-- Top Decorative Ribbon -->
+  <div class="h-2 w-full bg-gradient-to-l from-pink-400 via-rose-400 to-fuchsia-400 no-print"></div>
+
+  <!-- Main Container -->
+  <div class="max-w-6xl mx-auto px-3 sm:px-6 pt-5 sm:pt-8">
+
+    <!-- HERO HEADER & ACTION BUTTONS -->
+    <header class="bridal-hero-bg rounded-3xl border border-pink-200/80 shadow-lg shadow-pink-100/60 p-5 sm:p-8 mb-6 relative overflow-hidden">
+      <!-- Decorative corner hearts/sparkles -->
+      <div class="absolute top-4 left-5 text-pink-300/60 select-none pointer-events-none text-3xl sm:text-5xl">✨</div>
+      <div class="absolute bottom-3 right-5 text-pink-200/70 select-none pointer-events-none text-3xl sm:text-4xl">🌸</div>
+
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 relative z-10">
+        <!-- Title & Subtitle -->
+        <div class="text-center lg:text-right">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-pink-100/80 text-pink-700 text-xs sm:text-sm font-bold mb-3 border border-pink-200">
+            <span>💍</span>
+            <span>دليل العروسة المتكامل</span>
+          </div>
+          <h1 class="font-bridal text-4xl sm:text-5xl md:text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-l from-pink-600 via-rose-500 to-fuchsia-600 leading-tight">
+            جهاز عهد
+          </h1>
+          <p class="text-gray-600 text-sm sm:text-base mt-2 font-medium">
+            من الألف للياء بترتيب ونظام — تابعي كل خطوة في تجهيز بيتك بكل حب وسهولة 💕
+          </p>
+        </div>
+
+        <!-- Export / Import Action Buttons -->
+        <div class="flex flex-wrap items-center justify-center lg:justify-end gap-2.5 no-print">
+          <!-- Download PDF -->
+          <button onclick="exportToPDF()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-l from-pink-600 to-rose-500 hover:from-pink-700 hover:to-rose-600 text-white font-bold text-sm shadow-md shadow-pink-200 transition-all active:scale-95 cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            <span>تحميل PDF</span>
+          </button>
+
+          <!-- Export CSV -->
+          <button onclick="exportToCSV()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white hover:bg-pink-50 text-pink-700 border-2 border-pink-200 font-bold text-sm shadow-sm transition-all active:scale-95 cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            <span>حفظ نسخة CSV</span>
+          </button>
+
+          <!-- Import CSV -->
+          <label class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-fuchsia-50 hover:bg-fuchsia-100 text-fuchsia-700 border-2 border-fuchsia-200 font-bold text-sm shadow-sm transition-all active:scale-95 cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+            </svg>
+            <span>استيراد CSV</span>
+            <input type="file" id="csvFileInput" accept=".csv" class="hidden" onchange="importFromCSV(event)" />
+          </label>
+
+          <!-- Reset Button -->
+          <button onclick="openResetModal()" title="إعادة ضبط القائمة" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-2xl bg-gray-50 hover:bg-red-50 text-gray-500 hover:text-red-600 border border-gray-200 hover:border-red-200 font-semibold text-sm transition-all cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span class="hidden sm:inline">إعادة ضبط</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- OVERALL PROGRESS DASHBOARD -->
+      <div class="mt-7 pt-6 border-t border-pink-100 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <!-- Circular Progress Ring -->
+        <div class="lg:col-span-4 flex items-center justify-center sm:justify-start gap-5 bg-gradient-to-l from-pink-50/90 to-white p-4 rounded-2xl border border-pink-100">
+          <div class="relative w-24 h-24 sm:w-28 sm:h-28 flex-shrink-0">
+            <svg class="w-full h-full" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="42" stroke="#FCE7F3" stroke-width="10" fill="none" />
+              <circle id="overallRing" class="progress-ring-circle" cx="50" cy="50" r="42" stroke="url(#pinkGradient)" stroke-width="10" stroke-linecap="round" fill="none" stroke-dasharray="263.89" stroke-dashoffset="263.89" />
+              <defs>
+                <linearGradient id="pinkGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#EC4899" />
+                  <stop offset="100%" stop-color="#F43F5E" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center">
+              <span id="overallPercentText" class="text-xl sm:text-2xl font-extrabold text-pink-600">0%</span>
+              <span class="text-[10px] text-gray-500 font-semibold">الإنجاز الكلي</span>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-base sm:text-lg font-extrabold text-gray-800">نسبة إنجاز الجهاز</h2>
+            <p id="overallMotivation" class="text-xs sm:text-sm text-pink-600 font-semibold mt-1">
+              يلا نبدأ رحلة التجهيز خطوة بخطوة ✨
+            </p>
+            <p class="text-[11px] text-gray-400 mt-1.5">
+              * يتم استبعاد «مش مهم دلوقتي» من حساب النسبة
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 Summary Stat Cards -->
+        <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <!-- Total Active -->
+          <div class="bg-white rounded-2xl p-3.5 border border-pink-100 shadow-sm text-center">
+            <div class="text-xs font-bold text-gray-500 mb-1">المطلوب حالياً</div>
+            <div id="statActiveTotal" class="text-2xl font-extrabold text-gray-800">0</div>
+            <div class="text-[11px] text-pink-500 font-medium mt-0.5">بند أساسي</div>
+          </div>
+
+          <!-- Bought -->
+          <div class="bg-emerald-50/70 rounded-2xl p-3.5 border border-emerald-200/80 shadow-sm text-center">
+            <div class="text-xs font-bold text-emerald-700 mb-1">جبته ✅</div>
+            <div id="statBought" class="text-2xl font-extrabold text-emerald-600">0</div>
+            <div class="text-[11px] text-emerald-600/80 font-medium mt-0.5">تم شراؤه</div>
+          </div>
+
+          <!-- Pending -->
+          <div class="bg-rose-50/80 rounded-2xl p-3.5 border border-rose-200/80 shadow-sm text-center">
+            <div class="text-xs font-bold text-rose-700 mb-1">لسه ⏳</div>
+            <div id="statPending" class="text-2xl font-extrabold text-rose-600">0</div>
+            <div class="text-[11px] text-rose-600/80 font-medium mt-0.5">متبقي للشراء</div>
+          </div>
+
+          <!-- Excluded / Later -->
+          <div class="bg-slate-50 rounded-2xl p-3.5 border border-slate-200/80 shadow-sm text-center">
+            <div class="text-xs font-bold text-slate-600 mb-1">مش مهم دلوقتي 💤</div>
+            <div id="statLater" class="text-2xl font-extrabold text-slate-500">0</div>
+            <div class="text-[11px] text-slate-400 font-medium mt-0.5">مستبعد من النسبة</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual Category Progress Grid -->
+      <div class="mt-6 pt-5 border-t border-pink-100">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-sm font-extrabold text-gray-700 flex items-center gap-1.5">
+            <span>📊</span>
+            <span>تقدم كل قسم (اضغطي للانتقال السريع)</span>
+          </h3>
+          <button onclick="toggleAllCategories()" id="toggleAllBtn" class="text-xs font-bold text-pink-600 hover:text-pink-700 underline cursor-pointer no-print">
+            طي / فتح جميع الأقسام
+          </button>
+        </div>
+        <div id="categoryOverviewGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
+          <!-- Dynamically populated mini progress cards -->
+        </div>
+      </div>
+    </header>
+
+    <!-- STICKY SEARCH & FILTER BAR -->
+    <div class="sticky top-2 z-30 bg-white/95 backdrop-blur-md rounded-2xl border border-pink-200 shadow-md shadow-pink-100/50 p-3 sm:p-4 mb-6 no-print">
+      <div class="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
+        <!-- Search Box -->
+        <div class="relative flex-1">
+          <input
+            type="text"
+            id="searchInput"
+            oninput="handleSearch(this.value)"
+            placeholder="ابحثي عن أي حاجة في الجهاز (مثلاً: تلاجة، طقم صيني، بيجامة...)"
+            class="w-full pl-9 pr-10 py-2.5 rounded-xl bg-pink-50/60 border border-pink-200 focus:border-pink-400 focus:bg-white focus:outline-none text-sm font-medium text-gray-700 placeholder-gray-400 transition-all"
+          />
+          <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-pink-400">🔍</span>
+          <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-pink-600 text-xs font-bold cursor-pointer">✕</button>
+        </div>
+
+        <!-- Status Filter Pills -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 md:pb-0">
+          <button onclick="setStatusFilter('all')" data-filter="all" class="filter-pill active-filter px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer bg-pink-600 text-white shadow-sm">
+            الكل
+          </button>
+          <button onclick="setStatusFilter('bought')" data-filter="bought" class="filter-pill px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer bg-pink-50 text-gray-600 hover:bg-emerald-50 hover:text-emerald-700">
+            جبته ✅
+          </button>
+          <button onclick="setStatusFilter('pending')" data-filter="pending" class="filter-pill px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer bg-pink-50 text-gray-600 hover:bg-rose-50 hover:text-rose-700">
+            لسه ⏳
+          </button>
+          <button onclick="setStatusFilter('later')" data-filter="later" class="filter-pill px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer bg-pink-50 text-gray-600 hover:bg-slate-100 hover:text-slate-700">
+            مش مهم دلوقتي 💤
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Category Tabs -->
+      <div id="categoryTabsBar" class="flex items-center gap-2 overflow-x-auto no-scrollbar mt-3 pt-2.5 border-t border-pink-100">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+
+    <!-- MAIN CHECKLIST SECTIONS -->
+    <main id="checklistContainer" class="space-y-6">
+      <!-- Categories and items rendered here -->
+    </main>
+
+    <!-- Empty Search State -->
+    <div id="emptyState" class="hidden text-center py-14 bg-white rounded-3xl border border-pink-100 shadow-sm">
+      <div class="text-5xl mb-3">🌸</div>
+      <h3 class="text-lg font-extrabold text-gray-700">مفيش نتائج مطابقة لبحثك</h3>
+      <p class="text-sm text-gray-500 mt-1">جربي تبحثي بكلمة تانية أو غيري الفلتر المختار</p>
+      <button onclick="resetFilters()" class="mt-4 px-5 py-2 rounded-xl bg-pink-600 text-white text-sm font-bold hover:bg-pink-700 transition cursor-pointer">
+        عرض كل القائمة
+      </button>
+    </div>
+
+  </div>
+
+  <!-- MODAL: Add / Edit Note & Quantity -->
+  <div id="noteModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/40 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl border border-pink-200 shadow-2xl max-w-md w-full p-6 animate-fade-in">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-lg font-extrabold text-pink-700 flex items-center gap-2">
+          <span>📝</span>
+          <span>ملاحظة أو عدد للبند</span>
+        </h3>
+        <button onclick="closeNoteModal()" class="text-gray-400 hover:text-gray-600 text-xl font-bold cursor-pointer">✕</button>
+      </div>
+      <p id="noteModalItemName" class="text-sm font-bold text-gray-700 bg-pink-50 px-3 py-2 rounded-xl mb-3"></p>
+      <label class="block text-xs font-bold text-gray-600 mb-1.5">اكتبي العدد، الماركة، اللون، أو السعر:</label>
+      <input type="text" id="noteModalInput" placeholder="مثلاً: جبت طقمين تركي / ماركة تورنيدو..." class="w-full px-4 py-2.5 rounded-xl border border-pink-200 focus:border-pink-500 focus:outline-none text-sm" />
+      <div class="flex justify-end gap-2 mt-5">
+        <button onclick="closeNoteModal()" class="px-4 py-2 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 text-sm font-bold cursor-pointer">إلغاء</button>
+        <button onclick="saveItemNote()" class="px-5 py-2 rounded-xl bg-pink-600 hover:bg-pink-700 text-white text-sm font-bold shadow-sm cursor-pointer">حفظ الملاحظة</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Add New Custom Item -->
+  <div id="addItemModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/40 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl border border-pink-200 shadow-2xl max-w-md w-full p-6">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-lg font-extrabold text-pink-700 flex items-center gap-2">
+          <span>✨</span>
+          <span>إضافة بند جديد للقائمة</span>
+        </h3>
+        <button onclick="closeAddItemModal()" class="text-gray-400 hover:text-gray-600 text-xl font-bold cursor-pointer">✕</button>
+      </div>
+      <p id="addItemCategoryLabel" class="text-xs font-bold text-pink-600 mb-3"></p>
+      <div class="space-y-3">
+        <div>
+          <label class="block text-xs font-bold text-gray-600 mb-1">اسم الحاجة:</label>
+          <input type="text" id="newItemNameInput" placeholder="اكتبي اسم البند الجديد..." class="w-full px-4 py-2.5 rounded-xl border border-pink-200 focus:border-pink-500 focus:outline-none text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-gray-600 mb-1">القسم الفرعي (اختياري):</label>
+          <input type="text" id="newItemSubInput" placeholder="مثلاً: الأساسي / الإضافي..." class="w-full px-4 py-2.5 rounded-xl border border-pink-200 focus:border-pink-500 focus:outline-none text-sm" />
+        </div>
+      </div>
+      <div class="flex justify-end gap-2 mt-5">
+        <button onclick="closeAddItemModal()" class="px-4 py-2 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 text-sm font-bold cursor-pointer">إلغاء</button>
+        <button onclick="confirmAddNewItem()" class="px-5 py-2 rounded-xl bg-pink-600 hover:bg-pink-700 text-white text-sm font-bold shadow-sm cursor-pointer">إضافة للقائمة</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Reset Confirmation -->
+  <div id="resetModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/40 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl border border-pink-200 shadow-2xl max-w-md w-full p-6 text-center">
+      <div class="w-14 h-14 rounded-full bg-red-50 text-red-500 flex items-center justify-center text-2xl mx-auto mb-3">⚠️</div>
+      <h3 class="text-lg font-extrabold text-gray-800">إعادة ضبط القائمة بالكامل؟</h3>
+      <p class="text-sm text-gray-500 mt-1.5">سيتم إرجاع جميع البنود إلى حالة «لسه» وحذف الملاحظات المحفوظة في المتصفح. يفضل حفظ نسخة CSV أولاً.</p>
+      <div class="flex justify-center gap-3 mt-6">
+        <button onclick="closeResetModal()" class="px-5 py-2.5 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 text-sm font-bold cursor-pointer">تراجع</button>
+        <button onclick="confirmResetAll()" class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-sm font-bold cursor-pointer">نعم، إعادة الضبط</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PDF Generation Overlay -->
+  <div id="pdfOverlay" class="fixed inset-0 z-50 hidden flex-col items-center justify-center bg-white/95 backdrop-blur-md p-4 overflow-y-auto">
+    <div class="text-center mb-4">
+      <div class="inline-block animate-bounce text-4xl mb-2">📄✨</div>
+      <h3 class="text-lg font-extrabold text-pink-700">جاري تجهيز ملف الـ PDF الخاص بجهاز عهد...</h3>
+      <p class="text-xs text-gray-500">لحظات وسيبدأ التحميل تلقائياً</p>
+    </div>
+    <!-- Container where clean PDF content is temporarily rendered for sharp capture -->
+    <div id="pdfContentHost" class="w-full max-w-3xl bg-white p-6 border border-pink-200 rounded-xl shadow-sm text-right" dir="rtl"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform translate-y-3">
+    <div id="toastInner" class="px-5 py-3 rounded-2xl bg-gray-900/90 text-white text-sm font-bold shadow-xl flex items-center gap-2 backdrop-blur-md">
+      <span id="toastIcon">✨</span>
+      <span id="toastMessage">تم الحفظ</span>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. COMPLETE BRIDAL TROUSSEAU DATA ("جهاز عهد" - FROM A TO Z)
+    // =========================================================================
+    const INITIAL_CATEGORIES = [
+      {
+        id: 'appliances',
+        title: 'الأجهزة الكهربائية',
+        icon: '🔌',
+        items: [
+          // الأساسي
+          { name: 'تلاجة', sub: 'الأساسي' },
+          { name: 'غسالة', sub: 'الأساسي' },
+          { name: 'بوتجاز', sub: 'الأساسي' },
+          { name: 'شاشة', sub: 'الأساسي' },
+          { name: 'كتشن مشين', sub: 'الأساسي' },
+          { name: 'مكنسة كهربائية', sub: 'الأساسي' },
+          { name: 'مراوح', sub: 'الأساسي' },
+          // الإضافي
+          { name: 'ميكرويف أو فرن كهرباء', sub: 'الإضافي' },
+          { name: 'غسالة أطباق', sub: 'الإضافي' },
+          { name: 'غسالة أطفال', sub: 'الإضافي' },
+          { name: 'ديب فريزر', sub: 'الإضافي' },
+          { name: 'مبرد مياه', sub: 'الإضافي' },
+          { name: 'تكييف', sub: 'الإضافي' },
+          { name: 'شواية كهرباء', sub: 'الإضافي' },
+          { name: 'مضرب بيض كهرباء', sub: 'الإضافي' },
+          { name: 'هاند بلندر', sub: 'الإضافي' },
+          { name: 'عجان', sub: 'الإضافي' }
+        ]
+      },
+      {
+        id: 'kitchen_cookware',
+        title: 'مستلزمات المطبخ: الأواني والأطقم',
+        icon: '🍲',
+        items: [
+          { name: 'طقم جيرانيت + طقم توزيع جيرانيت', sub: 'أطقم الحلل والتقديم' },
+          { name: 'طقم استانلس + طقم توزيع استانلس', sub: 'أطقم الحلل والتقديم' },
+          { name: 'طقم بايركس', sub: 'أطقم الحلل والتقديم' },
+          { name: 'طقم ملامين', sub: 'أطقم الحلل والتقديم' },
+          { name: 'طقم اركوبال', sub: 'أطقم الحلل والتقديم' },
+          { name: 'طقم صيني', sub: 'أطقم الحلل والتقديم' },
+          { name: 'طقم عشا', sub: 'أطقم الحلل والتقديم' },
+          { name: 'طقم شاي', sub: 'أطقم المشروبات والضيافة' },
+          { name: 'طقم قهوة', sub: 'أطقم المشروبات والضيافة' },
+          { name: 'طقم شربة', sub: 'أطقم المشروبات والضيافة' },
+          { name: 'طقم شربات', sub: 'أطقم المشروبات والضيافة' },
+          { name: 'طقم خشاف', sub: 'أطقم المشروبات والضيافة' },
+          { name: 'طقم سكاكين', sub: 'أدوات المائدة والنيش' },
+          { name: 'شنطة معالق', sub: 'أدوات المائدة والنيش' },
+          { name: 'عدد أطقم كاسات للنيش والمطبخ', sub: 'أدوات المائدة والنيش' },
+          { name: 'طقم صواني تقديم', sub: 'الصواني والطواجن' },
+          { name: 'طقم صواني استانلس بأحجام مختلفة', sub: 'الصواني والطواجن' },
+          { name: 'صواني فرن مدورة ومربعة ومستطيلة (تيفال - ألومنيوم)', sub: 'الصواني والطواجن' },
+          { name: 'طقم صواني ميلامين', sub: 'الصواني والطواجن' },
+          { name: 'صواني بيتزا', sub: 'الصواني والطواجن' },
+          { name: 'طقم كنك', sub: 'أواني الطهي المتنوعة' },
+          { name: 'طقم كازورلات بأحجام مختلفة', sub: 'أواني الطهي المتنوعة' },
+          { name: 'طقم طاسات قلي + طاسة غويطة للبطاطس', sub: 'أواني الطهي المتنوعة' },
+          { name: 'طقم طواجن فرن', sub: 'الصواني والطواجن' },
+          { name: 'طقم فروت سلط', sub: 'أطقم المشروبات والضيافة' },
+          { name: 'طقم جيلي', sub: 'أطقم المشروبات والضيافة' },
+          { name: 'طقم مجات للمشروبات', sub: 'أطقم المشروبات والضيافة' },
+          { name: 'طقم كوب عصائر ومياه', sub: 'أطقم المشروبات والضيافة' },
+          { name: 'طقم مقصات', sub: 'أدوات المائدة والنيش' },
+          { name: 'طقم توابل', sub: 'أدوات المائدة والنيش' },
+          { name: 'طقم ملاحات', sub: 'أدوات المائدة والنيش' }
+        ]
+      },
+      {
+        id: 'kitchen_utensils',
+        title: 'مستلزمات المطبخ: الرفايع',
+        icon: '🥄',
+        items: [
+          { name: 'مجموعة من الأطباق البلاستيك بأحجام مختلفة', sub: 'بلاستيكات ومصافي' },
+          { name: 'طبق غسيل الأرز', sub: 'بلاستيكات ومصافي' },
+          { name: 'مصافي بلاستيك', sub: 'بلاستيكات ومصافي' },
+          { name: 'مضرب بيض يدوي', sub: 'أدوات التحضير' },
+          { name: 'مضرب نسكافيه', sub: 'أدوات التحضير' },
+          { name: 'هون', sub: 'أدوات التحضير' },
+          { name: 'مخرطة', sub: 'أدوات التحضير' },
+          { name: 'سلطانية شربة', sub: 'أدوات الاستخدام اليومي' },
+          { name: 'شياطة', sub: 'أدوات البوتجاز والفرن' },
+          { name: 'قطاعة بيتزا', sub: 'أدوات التحضير' },
+          { name: 'مقشرة بطاطس', sub: 'أدوات التحضير' },
+          { name: 'مبشرة', sub: 'أدوات التحضير' },
+          { name: 'مقاوير للكوسة والباذنجان', sub: 'أدوات التحضير' },
+          { name: 'مفرمة توم', sub: 'أدوات التحضير' },
+          { name: 'هراسة بطاطس', sub: 'أدوات التحضير' },
+          { name: 'مدق للبانية والبوفتيك', sub: 'أدوات التحضير' },
+          { name: 'مانعة فوران اللبن', sub: 'أدوات البوتجاز والفرن' },
+          { name: 'لبانة', sub: 'أدوات البوتجاز والفرن' },
+          { name: 'عصارة ليمون', sub: 'أدوات التحضير' },
+          { name: 'عصارة برتقال', sub: 'أدوات التحضير' },
+          { name: 'صفاية حوض', sub: 'تنظيم المطبخ' },
+          { name: 'صفاية معالق', sub: 'تنظيم المطبخ' },
+          { name: 'نشابة', sub: 'أدوات المخبوزات' },
+          { name: 'صينية كاب كيك', sub: 'أدوات المخبوزات' },
+          { name: 'قوالب كيك', sub: 'أدوات المخبوزات' },
+          { name: 'أسياخ شيش طاووق', sub: 'أدوات البوتجاز والفرن' },
+          { name: 'شواية جريل', sub: 'أدوات البوتجاز والفرن' },
+          { name: 'سكرية', sub: 'أدوات الاستخدام اليومي' },
+          { name: 'فناجين قهوة للاستعمال', sub: 'أدوات الاستخدام اليومي' },
+          { name: 'أكواب ماء للاستعمال', sub: 'أدوات الاستخدام اليومي' },
+          { name: 'أكواب شاي للاستعمال', sub: 'أدوات الاستخدام اليومي' },
+          { name: 'كاسات عصير للاستعمال', sub: 'أدوات الاستخدام اليومي' },
+          { name: 'شوك ومعالق وسكاكين فرداني للاستعمال', sub: 'أدوات الاستخدام اليومي' },
+          { name: 'صينية عشا كبيرة', sub: 'أدوات الاستخدام اليومي' },
+          { name: 'قوالب ثلج', sub: 'تنظيم الثلاجة والتخزين' },
+          { name: 'قاعدة (للغسالة - الأنبوبة - البوتجاز)', sub: 'تنظيم المنزل' },
+          { name: 'ترابيزة المكواة', sub: 'تنظيم المنزل' },
+          { name: 'حلة ضغط', sub: 'أدوات البوتجاز والفرن' },
+          { name: 'كبة', sub: 'أدوات التحضير' },
+          { name: 'لوح تقطيع خشب وبلاستيك', sub: 'أدوات التحضير' },
+          { name: 'براد', sub: 'أدوات البوتجاز والفرن' },
+          { name: 'فرشة لدهن الصواني', sub: 'أدوات المخبوزات' },
+          { name: 'منخل دقيق', sub: 'أدوات المخبوزات' },
+          { name: 'عياشة', sub: 'تنظيم المطبخ' },
+          { name: 'بخاخات', sub: 'تنظيم المطبخ' },
+          { name: 'مسدس شمع', sub: 'أدوات المنزل' },
+          { name: 'خيط وإبر', sub: 'أدوات المنزل' },
+          { name: 'شنطة السوق', sub: 'أدوات المنزل' },
+          { name: 'سبت بلكونة', sub: 'أدوات الغسيل' },
+          { name: 'أحبال غسيل', sub: 'أدوات الغسيل' },
+          { name: 'علبة سلاكة ودان', sub: 'رفايع متنوعة' },
+          { name: 'علبة سلاكة سنان', sub: 'رفايع متنوعة' },
+          { name: 'شفاشق مياه وعصير', sub: 'تنظيم الثلاجة والتخزين' },
+          { name: 'علب تلاجة', sub: 'تنظيم الثلاجة والتخزين' },
+          { name: 'حافظ طعام', sub: 'تنظيم الثلاجة والتخزين' },
+          { name: 'حوامل مجات وكنك', sub: 'تنظيم المطبخ' },
+          { name: 'عليقات مطبخ', sub: 'تنظيم المطبخ' },
+          { name: 'أزايز مياه', sub: 'تنظيم الثلاجة والتخزين' },
+          { name: 'برطمانات تخزين', sub: 'تنظيم الثلاجة والتخزين' },
+          { name: 'شفشق معيار', sub: 'أدوات المخبوزات' },
+          { name: 'معالق بهارات', sub: 'أدوات التحضير' },
+          { name: 'ولاعة بوتجاز', sub: 'أدوات البوتجاز والفرن' },
+          { name: 'مصافي للسوائل', sub: 'بلاستيكات ومصافي' },
+          { name: 'مصفاة برجلين', sub: 'بلاستيكات ومصافي' },
+          { name: 'قمع', sub: 'أدوات التحضير' },
+          { name: 'طبق غويط للعجن', sub: 'أدوات المخبوزات' },
+          { name: 'طبق فاكهة', sub: 'أدوات الاستخدام اليومي' },
+          { name: 'طبق تسالي', sub: 'أدوات الاستخدام اليومي' },
+          { name: 'جوانتي حراري', sub: 'أدوات البوتجاز والفرن' },
+          { name: 'فتاحة', sub: 'أدوات التحضير' },
+          { name: 'رياشة', sub: 'أدوات التحضير' },
+          { name: 'ورق فويل', sub: 'مستهلكات المطبخ' },
+          { name: 'مريلة مطبخ', sub: 'مفروشات ومستهلكات المطبخ' },
+          { name: 'مناديل مطبخ', sub: 'مستهلكات المطبخ' },
+          { name: 'حامل مناديل مطبخ', sub: 'تنظيم المطبخ' },
+          { name: 'مفارش مطبخ', sub: 'مفروشات ومستهلكات المطبخ' },
+          { name: 'فوط مطبخ', sub: 'مفروشات ومستهلكات المطبخ' },
+          { name: 'أكياس قمامة للمطبخ', sub: 'مستهلكات المطبخ' },
+          { name: 'ليف للمطبخ', sub: 'مستهلكات المطبخ' },
+          { name: 'سفنج لغسيل الجرانيت والتيفال', sub: 'مستهلكات المطبخ' },
+          { name: 'ستارة مطبخ', sub: 'مفروشات ومستهلكات المطبخ' },
+          { name: 'كسوة بوتجاز وأنبوبة', sub: 'مفروشات ومستهلكات المطبخ' },
+          { name: 'غطاء غسالة', sub: 'مفروشات ومستهلكات المطبخ' }
+        ]
+      },
+      {
+        id: 'bath_cleaning',
+        title: 'البلاستيكات ومستلزمات الحمام والنظافة',
+        icon: '🧼',
+        items: [
+          // البلاستيكات ومستلزمات الحمام
+          { name: 'تربو', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'سبت غسيل كبير (للغسيل الوسخ)', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'طبق بلاستيك صغير وكبير للحمام', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'عدد باسكت للغرف', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'باسكت كبير للمطبخ', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'باسكت صغير للحمام', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'منشر داخلي', sub: 'أدوات الغسيل والتنظيم' },
+          { name: 'منشر الحمام', sub: 'أدوات الغسيل والتنظيم' },
+          { name: 'مشابك', sub: 'أدوات الغسيل والتنظيم' },
+          { name: 'سبت مشابك', sub: 'أدوات الغسيل والتنظيم' },
+          { name: 'أحبال غسيل', sub: 'أدوات الغسيل والتنظيم' },
+          { name: 'مشمع غسيل', sub: 'أدوات الغسيل والتنظيم' },
+          { name: 'شماعات ستان وخشب وبلاستيك', sub: 'أدوات الغسيل والتنظيم' },
+          { name: 'عليقة ملابس لباب الحمام', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'طقم حمام', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'ستارة بانيو', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'ستارة شباك الحمام', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'ليف للحمام', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'ليفة شاور', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'بونية شاور', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'زعافة', sub: 'أدوات التنظيف' },
+          { name: 'مقشة خشنة', sub: 'أدوات التنظيف' },
+          { name: 'مقشة ناعمة', sub: 'أدوات التنظيف' },
+          { name: 'مساحة', sub: 'أدوات التنظيف' },
+          { name: 'جردل بشرشوبة', sub: 'أدوات التنظيف' },
+          { name: 'جاروف', sub: 'أدوات التنظيف' },
+          { name: 'فرشة بلاط وسجاد', sub: 'أدوات التنظيف' },
+          { name: 'فرشة شباك', sub: 'أدوات التنظيف' },
+          { name: 'فرشة أحذية', sub: 'أدوات التنظيف' },
+          { name: 'مساحة زجاج', sub: 'أدوات التنظيف' },
+          { name: 'سدادة بانيو', sub: 'البلاستيكات ومستلزمات الحمام' },
+          { name: 'سلاكة بلاعات', sub: 'البلاستيكات ومستلزمات الحمام' },
+          // مستلزمات النظافة
+          { name: 'ديتول', sub: 'مستلزمات النظافة' },
+          { name: 'فينيك', sub: 'مستلزمات النظافة' },
+          { name: 'منظف أرضيات', sub: 'مستلزمات النظافة' },
+          { name: 'مسحوق غسيل', sub: 'مستلزمات النظافة' },
+          { name: 'معطر غسيل', sub: 'مستلزمات النظافة' },
+          { name: 'معطر مفارش', sub: 'مستلزمات النظافة' },
+          { name: 'كلوركس ألوان وأبيض', sub: 'مستلزمات النظافة' },
+          { name: 'سائل تنظيف الفرن', sub: 'مستلزمات النظافة' },
+          { name: 'سائل تنظيف المواعين', sub: 'مستلزمات النظافة' },
+          { name: 'بليدج تلميع خشب', sub: 'مستلزمات النظافة' },
+          { name: 'ملمع زجاج', sub: 'مستلزمات النظافة' },
+          { name: 'جليد معطر', sub: 'مستلزمات النظافة' },
+          { name: 'فواحة ومعطر جو', sub: 'مستلزمات النظافة' },
+          { name: 'بخور ومبخرة', sub: 'مستلزمات النظافة' }
+        ]
+      },
+      {
+        id: 'linens',
+        title: 'المفروشات',
+        icon: '🛏️',
+        items: [
+          { name: 'بطانية مفرد', sub: 'البطاطين والألحفة' },
+          { name: 'بطانية مجوز', sub: 'البطاطين والألحفة' },
+          { name: 'لحاف فايبر', sub: 'البطاطين والألحفة' },
+          { name: 'لحاف فايبر ستان', sub: 'البطاطين والألحفة' },
+          { name: 'مفرش سرير عروسة', sub: 'البطاطين والألحفة' },
+          { name: 'لحاف أطفال', sub: 'البطاطين والألحفة' },
+          { name: 'عدد كوفرتة أطفال ونوم', sub: 'الملايات والكوفرتات' },
+          { name: 'عدد أطقم فوط قطيفة', sub: 'الفوط والبشاكير' },
+          { name: 'عدد أطقم فوط قطن', sub: 'الفوط والبشاكير' },
+          { name: 'عدد ٢ بشكير', sub: 'الفوط والبشاكير' },
+          { name: 'عدد ١ برنس حمام', sub: 'الفوط والبشاكير' },
+          { name: 'ملايات سرير للنوم سادة', sub: 'الملايات والكوفرتات' },
+          { name: 'ملايات سرير للنوم منقوش', sub: 'الملايات والكوفرتات' },
+          { name: 'ملايات سرير أطفال سادة', sub: 'الملايات والكوفرتات' },
+          { name: 'ملايات سرير أطفال منقوش', sub: 'الملايات والكوفرتات' },
+          { name: 'مفرش قطيفة للنوم', sub: 'البطاطين والألحفة' },
+          { name: 'دفايات للأطفال', sub: 'البطاطين والألحفة' },
+          { name: 'دفاية للنوم', sub: 'البطاطين والألحفة' },
+          { name: 'مفرش سفرة', sub: 'مفارش الترابيزات والديكور' },
+          { name: 'مفارش للترابيزات', sub: 'مفارش الترابيزات والديكور' },
+          { name: 'مفرش تسريحة', sub: 'مفارش الترابيزات والديكور' },
+          { name: 'غطاء علب مناديل', sub: 'مفارش الترابيزات والديكور' },
+          { name: 'مفارش دولاب مفارش', sub: 'مفارش الترابيزات والديكور' },
+          { name: 'دانتيل لتقديم الصواني', sub: 'مفارش الترابيزات والديكور' },
+          { name: 'مفارش للنيش', sub: 'مفارش الترابيزات والديكور' },
+          { name: 'مفارش للمطبخ', sub: 'مفارش الترابيزات والديكور' },
+          { name: 'مفارش تلاجة بلاستيك', sub: 'مفارش الترابيزات والديكور' }
+        ]
+      },
+      {
+        id: 'antiques',
+        title: 'أنتيكات وإضافات (مش ضروري)',
+        icon: '🏺',
+        note: 'هذا القسم إضافي حسب الرغبة والميزانية، يمكنكِ تحديد ما لا تحتاجينه الآن كـ «مش مهم دلوقتي».',
+        items: [
+          { name: 'شمعدان كريستال', sub: 'أنتيكات وإضافات' },
+          { name: 'شيالة كحك وبسكوت', sub: 'أنتيكات وإضافات' },
+          { name: 'بونبونيرة كريستال', sub: 'أنتيكات وإضافات' },
+          { name: 'طبق فاكهة كريستال', sub: 'أنتيكات وإضافات' },
+          { name: 'طفاية كريستال', sub: 'أنتيكات وإضافات' },
+          { name: 'فازات كريستال', sub: 'أنتيكات وإضافات' },
+          { name: 'فازات للصالة والغرف', sub: 'أنتيكات وإضافات' },
+          { name: 'براويز وتابلوهات', sub: 'أنتيكات وإضافات' },
+          { name: 'أباجورات لغرفة النوم', sub: 'أنتيكات وإضافات' },
+          { name: 'ورد بلاستيك للفازات', sub: 'أنتيكات وإضافات' },
+          { name: 'فازات عمود كبيرة', sub: 'أنتيكات وإضافات' }
+        ]
+      },
+      {
+        id: 'clothing',
+        title: 'الملابس واللانجيري',
+        icon: '👗',
+        items: [
+          // ملابس البيت
+          { name: 'عدد بيجامة برمودة', sub: 'ملابس البيت' },
+          { name: 'عدد بيجامة شورت', sub: 'ملابس البيت' },
+          { name: 'عدد بيجامة كاملة صيفي', sub: 'ملابس البيت' },
+          { name: 'عدد جلبية صيفي', sub: 'ملابس البيت' },
+          { name: 'عباية استقبال صيفي', sub: 'ملابس البيت' },
+          { name: 'عدد بنطلون اسبوت صيفي', sub: 'ملابس البيت' },
+          { name: 'عدد باديهات كت قطن', sub: 'ملابس البيت' },
+          { name: 'عدد شورت بيت', sub: 'ملابس البيت' },
+          { name: 'عدد فساتين قطن للبيت', sub: 'ملابس البيت' },
+          { name: 'عدد بيجامة شتوي', sub: 'ملابس البيت' },
+          { name: 'عدد دفاية', sub: 'ملابس البيت' },
+          { name: 'عدد جلبية شتوي', sub: 'ملابس البيت' },
+          { name: 'عدد عباية استقبال شتوي', sub: 'ملابس البيت' },
+          { name: 'عدد بنطلونات سبورت شتوي', sub: 'ملابس البيت' },
+          { name: 'إسدال صلاة', sub: 'ملابس البيت' },
+          { name: 'عباية للسوق', sub: 'ملابس البيت' },
+          // ملابس الخروج
+          { name: '٢ فستان قطن كات أبيض وأسود', sub: 'ملابس الخروج' },
+          { name: '٢ شيميز أبيض وأسود', sub: 'ملابس الخروج' },
+          { name: '٢ بناطيل استريتش أبيض وأسود', sub: 'ملابس الخروج' },
+          { name: '٢ أندر شيرت أبيض وأسود', sub: 'ملابس الخروج' },
+          { name: 'عدد جيب أو بناطيل أو فساتين', sub: 'ملابس الخروج' },
+          { name: 'عدد بلوزات صيفي', sub: 'ملابس الخروج' },
+          { name: 'عدد بلوفرات شتوي', sub: 'ملابس الخروج' },
+          { name: 'عدد جواكت شتوي', sub: 'ملابس الخروج' },
+          { name: 'عدد طرح حسب كل طقم', sub: 'ملابس الخروج' },
+          { name: 'عدد بناطيل قماش', sub: 'ملابس الخروج' },
+          { name: 'عدد عبايات خروج', sub: 'ملابس الخروج' },
+          { name: 'عدد بندانات', sub: 'ملابس الخروج' },
+          // اللانجيري
+          { name: 'روب بقميصه ستان', sub: 'اللانجيري' },
+          { name: 'روب بقميصه عادي', sub: 'اللانجيري' },
+          { name: 'بجامة ستان', sub: 'اللانجيري' },
+          { name: 'عدد قميص نوم قصير', sub: 'اللانجيري' },
+          { name: 'عدد قميص نوم طويل', sub: 'اللانجيري' },
+          { name: 'عدد أندر خروج', sub: 'اللانجيري' },
+          { name: 'عدد أندر بيت', sub: 'اللانجيري' },
+          { name: 'عدد برا', sub: 'اللانجيري' },
+          { name: 'عدد طقم برا بالأندر', sub: 'اللانجيري' },
+          { name: 'عدد كاش مايوه', sub: 'اللانجيري' },
+          // مستلزمات الملابس
+          { name: 'شنط يد كروس وعادية', sub: 'مستلزمات الملابس' },
+          { name: 'محفظة وبورتفيه', sub: 'مستلزمات الملابس' },
+          { name: 'أحذية', sub: 'مستلزمات الملابس' },
+          { name: 'شرابات', sub: 'مستلزمات الملابس' },
+          { name: 'إكسسوارات', sub: 'مستلزمات الملابس' },
+          { name: 'توك - بنس - دبابيس', sub: 'مستلزمات الملابس' },
+          { name: 'فرش أسنان', sub: 'مستلزمات الملابس' },
+          { name: 'شنطة مكياج', sub: 'مستلزمات الملابس' },
+          { name: 'بيبي ليس', sub: 'مستلزمات الملابس' },
+          { name: 'مراية صغيرة', sub: 'مستلزمات الملابس' },
+          { name: 'شباشب بيت', sub: 'مستلزمات الملابس' },
+          { name: 'شباشب حمام', sub: 'مستلزمات الملابس' },
+          { name: 'لكلوك شتوي', sub: 'مستلزمات الملابس' },
+          { name: 'مشط خشب - بلاستيك', sub: 'مستلزمات الملابس' },
+          { name: 'مناديل إزالة ميكاب', sub: 'مستلزمات الملابس' }
+        ]
+      },
+      {
+        id: 'care_makeup',
+        title: 'العناية الشخصية والميكاب',
+        icon: '💄',
+        note: 'نصيحة الميكاب: هاتي حسب ما بتستخدمي، ماتكتريش في الميكاب عشان لما بيقعد بيبوظ ويضر البشرة، وأهم من الميكاب نفسه إنه مايكونش كوبي.. شكرًا 💕',
+        items: [
+          { name: 'كريم لليد - القدمين', sub: 'العناية بالبشرة والجسم' },
+          { name: 'مقشر للوجه', sub: 'العناية بالبشرة والجسم' },
+          { name: 'غسول للوجه', sub: 'العناية بالبشرة والجسم' },
+          { name: 'مرطب للوجه', sub: 'العناية بالبشرة والجسم' },
+          { name: 'تونر للوجه', sub: 'العناية بالبشرة والجسم' },
+          { name: 'سيرم للوجه', sub: 'العناية بالبشرة والجسم' },
+          { name: 'مزيل ميكاب للوجه', sub: 'العناية بالبشرة والجسم' },
+          { name: 'بادي لوشن للجسم', sub: 'العناية بالبشرة والجسم' },
+          { name: 'بادي اسبلاش للجسم', sub: 'العناية بالبشرة والجسم' },
+          { name: 'بادي ميست للجسم', sub: 'العناية بالبشرة والجسم' },
+          { name: 'شاور جيل للجسم', sub: 'العناية بالبشرة والجسم' },
+          { name: 'غسول للمنطقة الحساسة', sub: 'العناية الخاصة والعطور' },
+          { name: 'مخمرية للمناطق الحساسة', sub: 'العناية الخاصة والعطور' },
+          { name: 'مسك الطهارة للمناطق الحساسة', sub: 'العناية الخاصة والعطور' },
+          { name: 'مطهر فم', sub: 'العناية الخاصة والعطور' },
+          { name: 'Perfume (برفيوم)', sub: 'العناية الخاصة والعطور' },
+          { name: 'زيوت وكريمات للشعر', sub: 'العناية بالشعر' },
+          { name: 'حمام كريم للشعر', sub: 'العناية بالشعر' },
+          { name: 'حمام زيت للشعر', sub: 'العناية بالشعر' },
+          { name: 'شامبوهات طبية للشعر', sub: 'العناية بالشعر' },
+          { name: 'بلسم', sub: 'العناية بالشعر' },
+          { name: 'أساسيات الميكاب (حسب الاستخدام الشخصي - أصلي وغير مقلد)', sub: 'الميكاب' }
+        ]
+      },
+      {
+        id: 'pantry',
+        title: 'الخزين ومستلزمات المطبخ الغذائية',
+        icon: '🧺',
+        items: [
+          { name: 'زيت ذرة أو عباد - زيت زيتون - خل', sub: 'الأساسيات والزيوت' },
+          { name: 'زبدة - سمنة', sub: 'الأساسيات والزيوت' },
+          { name: 'رز أبيض - بسمتي', sub: 'الحبوب والمكرونات' },
+          { name: 'مكرونة بأنواعها', sub: 'الحبوب والمكرونات' },
+          { name: 'سكر', sub: 'الأساسيات والزيوت' },
+          { name: 'دقيق', sub: 'الأساسيات والزيوت' },
+          { name: 'مشروبات (شاي فتلة - شاي عادي - نسكافيه - قهوة - كاكاو - سحلب - ينسون - حلبة - موغات - كراوية - كركديه - لبن بودرة - عصير بودرة)', sub: 'المشروبات' },
+          { name: 'بهارات (ملح - فلفل أسود - كمون - شطة - كسبرة - مرقة - بابريكا - كاري - كركم - بهارات هندي - قرفة - قرنفل - حبهان - ورق لورى - نشا)', sub: 'البهارات والتوابل' },
+          { name: 'صلصة طماطم - مستطردة - كاتشب - مايونيز - صويا صوص - خلطة بشاميل', sub: 'الصوصات والصلصات' },
+          { name: 'لوبيا ناشفة - فاصوليا بيضة - بقسماط ناعم', sub: 'البقوليات والمخبوزات' },
+          { name: 'جيلي - كريم كراميل - بسبوسة - فانيليا - بيكينج باودر - خميرة', sub: 'الحلويات ومستلزمات الخبز' },
+          { name: 'تونة', sub: 'المعلبات والأجبان' },
+          { name: 'عسل أبيض وأسود - مربى - طحينية', sub: 'الفطار والحلويات' },
+          { name: 'مخلل - طحينة', sub: 'المقبلات' },
+          { name: 'جبن بأنواعها', sub: 'المعلبات والأجبان' },
+          { name: 'خضروات', sub: 'الطازج والمجمدات' },
+          { name: 'لحوم وطيور', sub: 'الطازج والمجمدات' },
+          { name: 'شيكولاتة للتقديم', sub: 'الضيافة' },
+          { name: 'بسكوت وكحك', sub: 'الضيافة' }
+        ]
+      }
+    ];
+
+    const STORAGE_KEY = 'ahd_trousseau_checklist_v1';
+
+    // Application State
+    let categoriesData = [];
+    let collapsedCategories = {};
+    let currentSearch = '';
+    let currentStatusFilter = 'all';
+    let currentCategoryTab = 'all';
+    let allCollapsed = false;
+
+    // Modal tracking variables
+    let activeNoteTarget = null; // { catId, itemId }
+    let activeAddTargetCatId = null;
+
+    // =========================================================================
+    // 2. INITIALIZATION & STORAGE
+    // =========================================================================
+    function buildFreshData() {
+      return INITIAL_CATEGORIES.map((cat, cIdx) => ({
+        id: cat.id,
+        title: cat.title,
+        icon: cat.icon,
+        note: cat.note || '',
+        items: cat.items.map((item, iIdx) => ({
+          id: `${cat.id}_${iIdx + 1}`,
+          name: item.name,
+          sub: item.sub || 'عام',
+          status: 'pending', // 'bought' | 'pending' | 'later'
+          note: ''
+        }))
+      }));
+    }
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            categoriesData = parsed;
+            return;
+          }
+        }
+      } catch (e) {
+        console.error('Error loading state:', e);
+      }
+      categoriesData = buildFreshData();
+    }
+
+    function saveState(showToastMsg = false) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(categoriesData));
+        if (showToastMsg) {
+          showToast('تم حفظ التغييرات تلقائياً ✨', '💾');
+        }
+      } catch (e) {
+        console.error('Error saving state:', e);
+      }
+    }
+
+    // =========================================================================
+    // 3. PROGRESS CALCULATIONS (Excluding "مش مهم دلوقتي")
+    // =========================================================================
+    function calculateCategoryStats(category) {
+      let bought = 0;
+      let pending = 0;
+      let later = 0;
+
+      category.items.forEach(item => {
+        if (item.status === 'bought') bought++;
+        else if (item.status === 'later') later++;
+        else pending++;
+      });
+
+      const activeTotal = bought + pending;
+      const percent = activeTotal === 0 ? 0 : Math.round((bought / activeTotal) * 100);
+
+      return { bought, pending, later, activeTotal, percent };
+    }
+
+    function calculateOverallStats() {
+      let bought = 0;
+      let pending = 0;
+      let later = 0;
+
+      categoriesData.forEach(cat => {
+        const s = calculateCategoryStats(cat);
+        bought += s.bought;
+        pending += s.pending;
+        later += s.later;
+      });
+
+      const activeTotal = bought + pending;
+      const percent = activeTotal === 0 ? 0 : Math.round((bought / activeTotal) * 100);
+
+      return { bought, pending, later, activeTotal, percent };
+    }
+
+    // =========================================================================
+    // 4. UI RENDERING
+    // =========================================================================
+    function renderAll() {
+      renderDashboard();
+      renderCategoryTabs();
+      renderChecklist();
+    }
+
+    function renderDashboard() {
+      const overall = calculateOverallStats();
+
+      // Update numbers
+      document.getElementById('statActiveTotal').textContent = overall.activeTotal;
+      document.getElementById('statBought').textContent = overall.bought;
+      document.getElementById('statPending').textContent = overall.pending;
+      document.getElementById('statLater').textContent = overall.later;
+      document.getElementById('overallPercentText').textContent = `${overall.percent}%`;
+
+      // Update SVG Circular Gauge
+      const circle = document.getElementById('overallRing');
+      const circumference = 2 * Math.PI * 42; // ~263.89
+      const offset = circumference - (overall.percent / 100) * circumference;
+      circle.style.strokeDashoffset = offset;
+
+      // Motivational text
+      const motEl = document.getElementById('overallMotivation');
+      if (overall.percent === 100 && overall.activeTotal > 0) {
+        motEl.textContent = 'ألف مبروك يا عروسة! خلصتي كل جهازك بالكامل 🎉👰💍';
+      } else if (overall.percent >= 75) {
+        motEl.textContent = 'قربتي تخلصي! فاضل لمسات بسيطة وتكوني جاهزة 💖';
+      } else if (overall.percent >= 40) {
+        motEl.textContent = 'عاش يا عهد! قطعتي شوط كبير وممتاز في الجهاز 🌸';
+      } else if (overall.percent > 0) {
+        motEl.textContent = 'بداية جميلة! كملي بنفس الترتيب والنظام ✨';
+      } else {
+        motEl.textContent = 'يلا نبدأ رحلة التجهيز خطوة بخطوة ✨';
+      }
+
+      // Render Category Overview Mini Cards
+      const grid = document.getElementById('categoryOverviewGrid');
+      grid.innerHTML = categoriesData.map(cat => {
+        const stats = calculateCategoryStats(cat);
+        const isDone = stats.percent === 100 && stats.activeTotal > 0;
+        return `
+          <button onclick="scrollToCategory('${cat.id}')" class="text-right bg-white hover:bg-pink-50/70 p-3 rounded-2xl border ${isDone ? 'border-emerald-300 bg-emerald-50/20' : 'border-pink-100'} shadow-xs transition-all cursor-pointer group">
+            <div class="flex items-center justify-between text-xs font-bold mb-1.5">
+              <span class="text-gray-700 group-hover:text-pink-700 truncate flex items-center gap-1.5">
+                <span>${cat.icon}</span>
+                <span class="truncate">${cat.title}</span>
+              </span>
+              <span class="flex-shrink-0 mr-2 ${isDone ? 'text-emerald-600' : 'text-pink-600'} font-extrabold">
+                ${stats.percent}%
+              </span>
+            </div>
+            <div class="w-full h-2 bg-pink-100 rounded-full overflow-hidden">
+              <div class="h-full rounded-full transition-all duration-500 ${isDone ? 'bg-emerald-500' : 'bg-gradient-to-l from-pink-500 to-rose-400'}" style="width: ${stats.percent}%"></div>
+            </div>
+            <div class="flex justify-between text-[10px] text-gray-400 font-semibold mt-1">
+              <span>جبته: ${stats.bought} من ${stats.activeTotal}</span>
+              ${stats.later > 0 ? `<span>مؤجل: ${stats.later}</span>` : ''}
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderCategoryTabs() {
+      const bar = document.getElementById('categoryTabsBar');
+      const allActive = currentCategoryTab === 'all';
+      let html = `
+        <button onclick="selectCategoryTab('all')" class="px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${allActive ? 'bg-pink-100 text-pink-700 border border-pink-300' : 'text-gray-500 hover:bg-pink-50'}">
+          🌸 كل الأقسام
+        </button>
+      `;
+
+      categoriesData.forEach(cat => {
+        const active = currentCategoryTab === cat.id;
+        html += `
+          <button onclick="selectCategoryTab('${cat.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${active ? 'bg-pink-100 text-pink-700 border border-pink-300' : 'text-gray-500 hover:bg-pink-50'}">
+            ${cat.icon} ${cat.title.split(':')[0]}
+          </button>
+        `;
+      });
+
+      bar.innerHTML = html;
+    }
+
+    function renderChecklist() {
+      const container = document.getElementById('checklistContainer');
+      const emptyState = document.getElementById('emptyState');
+      const query = currentSearch.trim().toLowerCase();
+
+      let totalVisibleItems = 0;
+      let sectionsHtml = '';
+
+      categoriesData.forEach(cat => {
+        if (currentCategoryTab !== 'all' && currentCategoryTab !== cat.id) return;
+
+        // Filter items inside category
+        const filteredItems = cat.items.filter(item => {
+          const matchesStatus = currentStatusFilter === 'all' || item.status === currentStatusFilter;
+          const matchesQuery = !query ||
+            item.name.toLowerCase().includes(query) ||
+            (item.sub && item.sub.toLowerCase().includes(query)) ||
+            (item.note && item.note.toLowerCase().includes(query));
+          return matchesStatus && matchesQuery;
+        });
+
+        if (filteredItems.length === 0) return;
+        totalVisibleItems += filteredItems.length;
+
+        const stats = calculateCategoryStats(cat);
+        const isCollapsed = !!collapsedCategories[cat.id];
+        const isDone = stats.percent === 100 && stats.activeTotal > 0;
+
+        // Group items by subcategory preserving order
+        const subGroups = [];
+        const subMap = {};
+        filteredItems.forEach(item => {
+          const subName = item.sub || 'عام';
+          if (!subMap[subName]) {
+            subMap[subName] = [];
+            subGroups.push({ name: subName, items: subMap[subName] });
+          }
+          subMap[subName].push(item);
+        });
+
+        sectionsHtml += `
+          <section id="cat-${cat.id}" class="bg-white rounded-3xl border ${isDone ? 'border-emerald-200' : 'border-pink-200/80'} shadow-md shadow-pink-100/40 overflow-hidden transition-all">
+            <!-- Category Header -->
+            <div class="p-4 sm:p-5 bg-gradient-to-l ${isDone ? 'from-emerald-50/80 to-white' : 'from-pink-50/90 via-rose-50/40 to-white'} border-b border-pink-100">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-center gap-3 cursor-pointer select-none" onclick="toggleCategory('${cat.id}')">
+                  <div class="w-11 h-11 rounded-2xl bg-white border border-pink-200 shadow-xs flex items-center justify-center text-2xl flex-shrink-0">
+                    ${cat.icon}
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-2 flex-wrap">
+                      <h2 class="text-base sm:text-lg font-extrabold text-gray-800">${cat.title}</h2>
+                      ${isDone ? '<span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[11px] font-extrabold">مكتمل 100% 🎉</span>' : ''}
+                    </div>
+                    <div class="flex items-center gap-3 text-xs text-gray-500 font-semibold mt-0.5">
+                      <span class="text-emerald-600">جبته: ${stats.bought}</span>
+                      <span>•</span>
+                      <span class="text-rose-600">لسه: ${stats.pending}</span>
+                      ${stats.later > 0 ? `<span>•</span><span class="text-slate-400">مش مهم دلوقتي: ${stats.later}</span>` : ''}
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Right side controls: Progress bar + Add item + Collapse toggle -->
+                <div class="flex items-center justify-between sm:justify-end gap-3">
+                  <div class="flex items-center gap-2 min-w-[130px] sm:min-w-[160px]">
+                    <div class="flex-1 h-2.5 bg-pink-100 rounded-full overflow-hidden">
+                      <div class="h-full rounded-full transition-all duration-500 ${isDone ? 'bg-emerald-500' : 'bg-gradient-to-l from-pink-600 to-rose-400'}" style="width: ${stats.percent}%"></div>
+                    </div>
+                    <span class="text-xs font-extrabold ${isDone ? 'text-emerald-600' : 'text-pink-600'} w-9 text-left">${stats.percent}%</span>
+                  </div>
+
+                  <button onclick="openAddItemModal('${cat.id}')" title="إضافة بند جديد لهذا القسم" class="px-2.5 py-1.5 rounded-xl bg-white hover:bg-pink-50 text-pink-600 border border-pink-200 text-xs font-bold transition cursor-pointer no-print">
+                    + إضافة
+                  </button>
+
+                  <button onclick="toggleCategory('${cat.id}')" title="طي / فتح القسم" class="w-8 h-8 rounded-xl bg-white hover:bg-pink-50 border border-pink-100 flex items-center justify-center text-gray-500 transition cursor-pointer no-print">
+                    <svg class="w-4 h-4 transform transition-transform ${isCollapsed ? 'rotate-180' : ''}" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              ${cat.note ? `
+                <div class="mt-3 px-3.5 py-2.5 rounded-2xl bg-amber-50/90 border border-amber-200/80 text-amber-900 text-xs sm:text-sm font-semibold flex items-start gap-2">
+                  <span class="text-base">💡</span>
+                  <span>${cat.note}</span>
+                </div>
+              ` : ''}
+            </div>
+
+            <!-- Category Items Body -->
+            <div class="${isCollapsed ? 'hidden' : 'block'} divide-y divide-pink-100/70">
+              ${subGroups.map(group => `
+                <div>
+                  ${subGroups.length > 1 || group.name !== cat.title ? `
+                    <div class="px-4 sm:px-6 py-2 bg-pink-50/40 text-xs font-extrabold text-pink-700 flex items-center gap-1.5 border-b border-pink-100/60">
+                      <span>🎀</span>
+                      <span>${group.name}</span>
+                      <span class="text-pink-400 font-semibold">(${group.items.length})</span>
+                    </div>
+                  ` : ''}
+
+                  <div class="divide-y divide-gray-100">
+                    ${group.items.map(item => renderItemRow(cat.id, item)).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        `;
+      });
+
+      if (totalVisibleItems === 0) {
+        container.innerHTML = '';
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+        container.innerHTML = sectionsHtml;
+      }
+    }
+
+    function renderItemRow(catId, item) {
+      const isBought = item.status === 'bought';
+      const isPending = item.status === 'pending';
+      const isLater = item.status === 'later';
+
+      let rowBg = 'bg-white hover:bg-pink-50/25';
+      if (isBought) rowBg = 'bg-emerald-50/35 hover:bg-emerald-50/60';
+      if (isLater) rowBg = 'bg-slate-50/70 hover:bg-slate-100/60 opacity-80';
+
+      return `
+        <div class="px-4 sm:px-6 py-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3 transition-colors ${rowBg}">
+          <!-- Item Name & Note -->
+          <div class="flex items-start gap-2.5 flex-1 min-w-0">
+            <span class="mt-0.5 text-sm select-none">
+              ${isBought ? '💖' : isLater ? '💤' : '🌸'}
+            </span>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-sm sm:text-[15px] font-bold ${isBought ? 'line-through text-emerald-800/80' : isLater ? 'text-slate-500' : 'text-gray-800'}">
+                  ${escapeHtml(item.name)}
+                </span>
+                <button onclick="openNoteModal('${catId}', '${item.id}')" title="إضافة ملاحظة أو عدد" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[11px] font-bold transition cursor-pointer no-print ${item.note ? 'bg-amber-100 text-amber-800 border border-amber-200' : 'bg-gray-100 hover:bg-pink-100 text-gray-500 hover:text-pink-700'}">
+                  <span>📝</span>
+                  <span>${item.note ? escapeHtml(item.note) : 'ملاحظة'}</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 Status Checkboxes: (جبته) | (لسه) | (مش مهم دلوقتي) -->
+          <div class="flex items-center gap-1.5 sm:gap-2 flex-wrap sm:flex-nowrap justify-end no-print">
+            <!-- Option 1: جبته -->
+            <button
+              type="button"
+              onclick="setItemStatus('${catId}', '${item.id}', 'bought')"
+              aria-pressed="${isBought}"
+              class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-extrabold border transition-all cursor-pointer select-none ${
+                isBought
+                  ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm shadow-emerald-200 scale-[1.02]'
+                  : 'bg-white hover:bg-emerald-50 text-gray-600 hover:text-emerald-700 border-gray-200'
+              }"
+            >
+              <span class="w-4 h-4 rounded-md border flex items-center justify-center text-[10px] ${
+                isBought ? 'bg-white text-emerald-600 border-white' : 'border-gray-300 bg-gray-50'
+              }">
+                ${isBought ? '✓' : ''}
+              </span>
+              <span>جبته</span>
+            </button>
+
+            <!-- Option 2: لسه -->
+            <button
+              type="button"
+              onclick="setItemStatus('${catId}', '${item.id}', 'pending')"
+              aria-pressed="${isPending}"
+              class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-extrabold border transition-all cursor-pointer select-none ${
+                isPending
+                  ? 'bg-pink-600 text-white border-pink-600 shadow-sm shadow-pink-200 scale-[1.02]'
+                  : 'bg-white hover:bg-pink-50 text-gray-600 hover:text-pink-700 border-gray-200'
+              }"
+            >
+              <span class="w-4 h-4 rounded-md border flex items-center justify-center text-[10px] ${
+                isPending ? 'bg-white text-pink-600 border-white' : 'border-gray-300 bg-gray-50'
+              }">
+                ${isPending ? '✓' : ''}
+              </span>
+              <span>لسه</span>
+            </button>
+
+            <!-- Option 3: مش مهم دلوقتي -->
+            <button
+              type="button"
+              onclick="setItemStatus('${catId}', '${item.id}', 'later')"
+              aria-pressed="${isLater}"
+              class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-extrabold border transition-all cursor-pointer select-none ${
+                isLater
+                  ? 'bg-slate-600 text-white border-slate-600 shadow-sm scale-[1.02]'
+                  : 'bg-white hover:bg-slate-100 text-gray-500 hover:text-slate-700 border-gray-200'
+              }"
+            >
+              <span class="w-4 h-4 rounded-md border flex items-center justify-center text-[10px] ${
+                isLater ? 'bg-white text-slate-600 border-white' : 'border-gray-300 bg-gray-50'
+              }">
+                ${isLater ? '✓' : ''}
+              </span>
+              <span>مش مهم دلوقتي</span>
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 5. INTERACTIONS & EVENT HANDLERS
+    // =========================================================================
+    function setItemStatus(catId, itemId, newStatus) {
+      const cat = categoriesData.find(c => c.id === catId);
+      if (!cat) return;
+      const item = cat.items.find(i => i.id === itemId);
+      if (!item) return;
+
+      const prevStats = calculateCategoryStats(cat);
+      item.status = newStatus;
+      saveState(false);
+      renderAll();
+
+      const newStats = calculateCategoryStats(cat);
+      if (newStatus === 'bought' && newStats.percent === 100 && prevStats.percent < 100 && newStats.activeTotal > 0) {
+        showToast(`مبروك! خلصتي قسم «${cat.title}» بالكامل 🎉`, '🥳');
+      }
+    }
+
+    function toggleCategory(catId) {
+      collapsedCategories[catId] = !collapsedCategories[catId];
+      renderChecklist();
+    }
+
+    function toggleAllCategories() {
+      allCollapsed = !allCollapsed;
+      categoriesData.forEach(cat => {
+        collapsedCategories[cat.id] = allCollapsed;
+      });
+      renderChecklist();
+    }
+
+    function scrollToCategory(catId) {
+      if (currentCategoryTab !== 'all' && currentCategoryTab !== catId) {
+        currentCategoryTab = 'all';
+        renderCategoryTabs();
+        renderChecklist();
+      }
+      collapsedCategories[catId] = false;
+      renderChecklist();
+      const el = document.getElementById(`cat-${catId}`);
+      if (el) {
+        const yOffset = -130;
+        const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }
+
+    function handleSearch(val) {
+      currentSearch = val;
+      const clearBtn = document.getElementById('clearSearchBtn');
+      if (val.trim()) clearBtn.classList.remove('hidden');
+      else clearBtn.classList.add('hidden');
+      renderChecklist();
+    }
+
+    function clearSearch() {
+      currentSearch = '';
+      document.getElementById('searchInput').value = '';
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      renderChecklist();
+    }
+
+    function setStatusFilter(status) {
+      currentStatusFilter = status;
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        const isTarget = btn.getAttribute('data-filter') === status;
+        if (isTarget) {
+          btn.className = 'filter-pill active-filter px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer bg-pink-600 text-white shadow-sm';
+        } else {
+          btn.className = 'filter-pill px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer bg-pink-50 text-gray-600 hover:bg-pink-100';
+        }
+      });
+      renderChecklist();
+    }
+
+    function selectCategoryTab(catId) {
+      currentCategoryTab = catId;
+      renderCategoryTabs();
+      renderChecklist();
+    }
+
+    function resetFilters() {
+      clearSearch();
+      setStatusFilter('all');
+      selectCategoryTab('all');
+    }
+
+    // =========================================================================
+    // 6. MODALS (NOTE, ADD CUSTOM ITEM, RESET)
+    // =========================================================================
+    function openNoteModal(catId, itemId) {
+      const cat = categoriesData.find(c => c.id === catId);
+      const item = cat?.items.find(i => i.id === itemId);
+      if (!item) return;
+
+      activeNoteTarget = { catId, itemId };
+      document.getElementById('noteModalItemName').textContent = item.name;
+      document.getElementById('noteModalInput').value = item.note || '';
+      const modal = document.getElementById('noteModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => document.getElementById('noteModalInput').focus(), 50);
+    }
+
+    function closeNoteModal() {
+      const modal = document.getElementById('noteModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      activeNoteTarget = null;
+    }
+
+    function saveItemNote() {
+      if (!activeNoteTarget) return;
+      const { catId, itemId } = activeNoteTarget;
+      const cat = categoriesData.find(c => c.id === catId);
+      const item = cat?.items.find(i => i.id === itemId);
+      if (item) {
+        item.note = document.getElementById('noteModalInput').value.trim();
+        saveState(true);
+        renderChecklist();
+      }
+      closeNoteModal();
+    }
+
+    function openAddItemModal(catId) {
+      const cat = categoriesData.find(c => c.id === catId);
+      if (!cat) return;
+      activeAddTargetCatId = catId;
+      document.getElementById('addItemCategoryLabel').textContent = `القسم: ${cat.icon} ${cat.title}`;
+      document.getElementById('newItemNameInput').value = '';
+      document.getElementById('newItemSubInput').value = cat.items[0]?.sub || 'إضافات مخصصة';
+      const modal = document.getElementById('addItemModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => document.getElementById('newItemNameInput').focus(), 50);
+    }
+
+    function closeAddItemModal() {
+      const modal = document.getElementById('addItemModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      activeAddTargetCatId = null;
+    }
+
+    function confirmAddNewItem() {
+      const name = document.getElementById('newItemNameInput').value.trim();
+      const sub = document.getElementById('newItemSubInput').value.trim() || 'إضافات مخصصة';
+      if (!name || !activeAddTargetCatId) {
+        showToast('من فضلك اكتبي اسم البند أولاً 🌸', '⚠️');
+        return;
+      }
+
+      const cat = categoriesData.find(c => c.id === activeAddTargetCatId);
+      if (cat) {
+        cat.items.push({
+          id: `${cat.id}_custom_${Date.now()}`,
+          name,
+          sub,
+          status: 'pending',
+          note: ''
+        });
+        collapsedCategories[cat.id] = false;
+        saveState(false);
+        renderAll();
+        showToast(`تمت إضافة «${name}» بنجاح ✨`, '💖');
+      }
+      closeAddItemModal();
+    }
+
+    function openResetModal() {
+      const modal = document.getElementById('resetModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeResetModal() {
+      const modal = document.getElementById('resetModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function confirmResetAll() {
+      categoriesData = buildFreshData();
+      collapsedCategories = {};
+      saveState(false);
+      renderAll();
+      closeResetModal();
+      showToast('تمت إعادة ضبط القائمة بالكامل ✨', '🔄');
+    }
+
+    // =========================================================================
+    // 7. CSV EXPORT & IMPORT (UTF-8 WITH BOM FOR ARABIC EXCELLENCE)
+    // =========================================================================
+    function statusToArabicLabel(status) {
+      if (status === 'bought') return 'جبته';
+      if (status === 'later') return 'مش مهم دلوقتي';
+      return 'لسه';
+    }
+
+    function arabicLabelToStatus(label) {
+      const clean = (label || '').trim().toLowerCase();
+      if (clean === 'bought' || clean === 'جبته' || clean === 'تم') return 'bought';
+      if (clean === 'later' || clean === 'مش مهم دلوقتي' || clean === 'مؤجل') return 'later';
+      return 'pending';
+    }
+
+    function escapeCsvField(field) {
+      const str = String(field ?? '');
+      if (str.includes('"') || str.includes(',') || str.includes('\n') || str.includes('\r')) {
+        return `"${str.replace(/"/g, '""')}"`;
+      }
+      return str;
+    }
+
+    function exportToCSV() {
+      const headers = ['CategoryID', 'CategoryTitle', 'Subcategory', 'ItemID', 'ItemName', 'StatusKey', 'StatusArabic', 'Note'];
+      const rows = [headers.join(',')];
+
+      categoriesData.forEach(cat => {
+        cat.items.forEach(item => {
+          rows.push([
+            escapeCsvField(cat.id),
+            escapeCsvField(cat.title),
+            escapeCsvField(item.sub),
+            escapeCsvField(item.id),
+            escapeCsvField(item.name),
+            escapeCsvField(item.status),
+            escapeCsvField(statusToArabicLabel(item.status)),
+            escapeCsvField(item.note || '')
+          ].join(','));
+        });
+      });
+
+      // Add UTF-8 BOM so Excel opens Arabic characters properly
+      const csvContent = '\uFEFF' + rows.join('\r\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+
+      const dateStr = new Date().toISOString().slice(0, 10);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `جهاز-عهد-${dateStr}.csv`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+
+      showToast('تم تحميل ملف CSV بنجاح لحفظ تقدمك 📥', '✅');
+    }
+
+    // RFC-4180 Compliant CSV Line Parser
+    function parseCSV(text) {
+      const cleanText = text.replace(/^\uFEFF/, '');
+      const rows = [];
+      let currentRow = [];
+      let currentVal = '';
+      let insideQuotes = false;
+
+      for (let i = 0; i < cleanText.length; i++) {
+        const char = cleanText[i];
+        const nextChar = cleanText[i + 1];
+
+        if (char === '"') {
+          if (insideQuotes && nextChar === '"') {
+            currentVal += '"';
+            i++;
+          } else {
+            insideQuotes = !insideQuotes;
+          }
+        } else if (char === ',' && !insideQuotes) {
+          currentRow.push(currentVal);
+          currentVal = '';
+        } else if ((char === '\n' || (char === '\r' && nextChar === '\n')) && !insideQuotes) {
+          if (char === '\r') i++;
+          currentRow.push(currentVal);
+          if (currentRow.some(cell => cell.trim() !== '')) {
+            rows.push(currentRow);
+          }
+          currentRow = [];
+          currentVal = '';
+        } else {
+          currentVal += char;
+        }
+      }
+
+      if (currentVal.length > 0 || currentRow.length > 0) {
+        currentRow.push(currentVal);
+        if (currentRow.some(cell => cell.trim() !== '')) {
+          rows.push(currentRow);
+        }
+      }
+      return rows;
+    }
+
+    function importFromCSV(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        try {
+          const content = e.target.result;
+          const rows = parseCSV(content);
+          if (rows.length < 2) {
+            showToast('الملف فارغ أو غير صالح للاستيراد ⚠️', '❌');
+            return;
+          }
+
+          const header = rows[0].map(h => h.trim().toLowerCase());
+          const catIdIdx = header.indexOf('categoryid');
+          const catTitleIdx = header.indexOf('categorytitle');
+          const subIdx = header.indexOf('subcategory');
+          const itemIdIdx = header.indexOf('itemid');
+          const itemNameIdx = header.indexOf('itemname');
+          const statusKeyIdx = header.indexOf('statuskey');
+          const statusArIdx = header.indexOf('statusarabic');
+          const noteIdx = header.indexOf('note');
+
+          let updatedCount = 0;
+
+          for (let r = 1; r < rows.length; r++) {
+            const cols = rows[r];
+            const catId = catIdIdx >= 0 ? cols[catIdIdx]?.trim() : '';
+            const itemId = itemIdIdx >= 0 ? cols[itemIdIdx]?.trim() : '';
+            const itemName = itemNameIdx >= 0 ? cols[itemNameIdx]?.trim() : '';
+            const rawStatus = (statusKeyIdx >= 0 && cols[statusKeyIdx]) ? cols[statusKeyIdx] : (statusArIdx >= 0 ? cols[statusArIdx] : 'pending');
+            const parsedStatus = arabicLabelToStatus(rawStatus);
+            const parsedNote = noteIdx >= 0 ? (cols[noteIdx] || '').trim() : '';
+
+            // Find matching category & item
+            let targetCat = categoriesData.find(c => c.id === catId);
+            if (!targetCat && catTitleIdx >= 0) {
+              targetCat = categoriesData.find(c => c.title === cols[catTitleIdx]?.trim());
+            }
+
+            if (targetCat) {
+              let targetItem = targetCat.items.find(i => i.id === itemId);
+              if (!targetItem && itemName) {
+                targetItem = targetCat.items.find(i => i.name.trim() === itemName);
+              }
+
+              if (targetItem) {
+                targetItem.status = parsedStatus;
+                targetItem.note = parsedNote;
+                updatedCount++;
+              } else if (itemName) {
+                // Add custom item from CSV if not found
+                targetCat.items.push({
+                  id: itemId || `${targetCat.id}_imp_${r}`,
+                  name: itemName,
+                  sub: (subIdx >= 0 && cols[subIdx]) ? cols[subIdx].trim() : 'مستورد',
+                  status: parsedStatus,
+                  note: parsedNote
+                });
+                updatedCount++;
+              }
+            }
+          }
+
+          saveState(false);
+          renderAll();
+          showToast(`تم استيراد البيانات وتحديث ${updatedCount} بند بنجاح 🎉`, '💖');
+        } catch (err) {
+          console.error(err);
+          showToast('حدث خطأ أثناء قراءة ملف CSV ⚠️', '❌');
+        } finally {
+          event.target.value = '';
+        }
+      };
+
+      reader.readAsText(file, 'UTF-8');
+    }
+
+    // =========================================================================
+    // 8. PDF REPORT GENERATION (WITH FULL ARABIC SUPPORT)
+    // =========================================================================
+    async function exportToPDF() {
+      const overlay = document.getElementById('pdfOverlay');
+      const host = document.getElementById('pdfContentHost');
+      const overall = calculateOverallStats();
+      const todayStr = new Date().toLocaleDateString('ar-EG', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+      });
+
+      // Build clean printable Arabic HTML report
+      let reportHtml = `
+        <div style="font-family: 'Cairo', sans-serif; direction: rtl; text-align: right; color: #1f2937;">
+          <!-- Report Header -->
+          <div style="text-align: center; border-bottom: 2px solid #F472B6; padding-bottom: 14px; margin-bottom: 18px;">
+            <h1 style="font-size: 28px; font-weight: 800; color: #DB2777; margin: 0;">💍 تقرير جهاز عهد 💍</h1>
+            <p style="font-size: 13px; color: #6B7280; margin: 4px 0 0 0;">قائمة جهاز العروسة من الألف للياء بترتيب ونظام • تاريخ التقرير: ${todayStr}</p>
+          </div>
+
+          <!-- Overall Stats Summary -->
+          <div style="display: flex; justify-content: space-between; gap: 10px; background: #FDF2F8; border: 1px solid #FBCFE8; border-radius: 12px; padding: 12px 16px; margin-bottom: 20px;">
+            <div style="text-align: center; flex: 1;">
+              <div style="font-size: 11px; color: #6B7280; font-weight: 700;">نسبة الإنجاز</div>
+              <div style="font-size: 22px; font-weight: 800; color: #DB2777;">${overall.percent}%</div>
+            </div>
+            <div style="text-align: center; flex: 1;">
+              <div style="font-size: 11px; color: #6B7280; font-weight: 700;">المطلوب حالياً</div>
+              <div style="font-size: 20px; font-weight: 800; color: #1F2937;">${overall.activeTotal}</div>
+            </div>
+            <div style="text-align: center; flex: 1;">
+              <div style="font-size: 11px; color: #047857; font-weight: 700;">جبته ✅</div>
+              <div style="font-size: 20px; font-weight: 800; color: #059669;">${overall.bought}</div>
+            </div>
+            <div style="text-align: center; flex: 1;">
+              <div style="font-size: 11px; color: #BE123C; font-weight: 700;">لسه ⏳</div>
+              <div style="font-size: 20px; font-weight: 800; color: #E11D48;">${overall.pending}</div>
+            </div>
+            <div style="text-align: center; flex: 1;">
+              <div style="font-size: 11px; color: #475569; font-weight: 700;">مش مهم دلوقتي 💤</div>
+              <div style="font-size: 20px; font-weight: 800; color: #64748B;">${overall.later}</div>
+            </div>
+          </div>
+      `;
+
+      categoriesData.forEach(cat => {
+        const s = calculateCategoryStats(cat);
+        reportHtml += `
+          <div style="margin-bottom: 18px; border: 1px solid #FBCFE8; border-radius: 10px; overflow: hidden; page-break-inside: avoid;">
+            <div style="background: #FCE7F3; padding: 8px 12px; display: flex; justify-content: space-between; align-items: center;">
+              <strong style="font-size: 14px; color: #9D174D;">${cat.icon} ${escapeHtml(cat.title)}</strong>
+              <span style="font-size: 12px; font-weight: 800; color: #BE185D;">الإنجاز: ${s.percent}% (${s.bought}/${s.activeTotal})</span>
+            </div>
+            <table style="width: 100%; border-collapse: collapse; font-size: 11.5px;">
+              <thead>
+                <tr style="background: #FFF8FA; border-bottom: 1px solid #FBCFE8;">
+                  <th style="padding: 6px 10px; text-align: right; width: 48%;">البند</th>
+                  <th style="padding: 6px 8px; text-align: right; width: 22%;">التصنيف</th>
+                  <th style="padding: 6px 8px; text-align: center; width: 15%;">الحالة</th>
+                  <th style="padding: 6px 8px; text-align: right; width: 15%;">ملاحظات</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${cat.items.map((item, idx) => {
+                  const statusColor = item.status === 'bought' ? '#059669' : item.status === 'later' ? '#64748B' : '#E11D48';
+                  const rowBg = idx % 2 === 0 ? '#FFFFFF' : '#FFFBFD';
+                  return `
+                    <tr style="background: ${rowBg}; border-bottom: 1px solid #F3F4F6;">
+                      <td style="padding: 5px 10px; font-weight: 600;">${escapeHtml(item.name)}</td>
+                      <td style="padding: 5px 8px; color: #6B7280;">${escapeHtml(item.sub)}</td>
+                      <td style="padding: 5px 8px; text-align: center; font-weight: 800; color: ${statusColor};">${statusToArabicLabel(item.status)}</td>
+                      <td style="padding: 5px 8px; color: #4B5563;">${escapeHtml(item.note || '-')}</td>
+                    </tr>
+                  `;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      });
+
+      reportHtml += `</div>`;
+      host.innerHTML = reportHtml;
+
+      overlay.classList.remove('hidden');
+      overlay.classList.add('flex');
+
+      // Wait briefly for fonts/DOM layout before capturing PDF
+      await new Promise(resolve => setTimeout(resolve, 350));
+
+      try {
+        if (typeof html2pdf !== 'undefined') {
+          const dateStr = new Date().toISOString().slice(0, 10);
+          const opt = {
+            margin: [10, 10, 10, 10],
+            filename: `جهاز-عهد-${dateStr}.pdf`,
+            image: { type: 'jpeg', quality: 0.96 },
+            html2canvas: { scale: 2, useCORS: true, letterRendering: false },
+            jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+            pagebreak: { mode: ['avoid-all', 'css', 'legacy'] }
+          };
+          await html2pdf().set(opt).from(host).save();
+          showToast('تم تحميل ملف PDF بنجاح 📄✨', '💖');
+        } else {
+          window.print();
+        }
+      } catch (err) {
+        console.error('PDF generation error:', err);
+        showToast('تعذر التحميل المباشر، جاري فتح نافذة الطباعة لحفظ PDF...', '🖨️');
+        setTimeout(() => window.print(), 400);
+      } finally {
+        overlay.classList.add('hidden');
+        overlay.classList.remove('flex');
+        host.innerHTML = '';
+      }
+    }
+
+    // =========================================================================
+    // 9. HELPERS & TOAST
+    // =========================================================================
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    let toastTimeout = null;
+    function showToast(message, icon = '✨') {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMessage').textContent = message;
+      document.getElementById('toastIcon').textContent = icon;
+
+      toast.classList.remove('opacity-0', 'translate-y-3');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-3');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 3200);
+    }
+
+    // Enter key support for modals
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeNoteModal();
+        closeAddItemModal();
+        closeResetModal();
+      }
+      if (e.key === 'Enter') {
+        if (!document.getElementById('noteModal').classList.contains('hidden')) {
+          saveItemNote();
+        } else if (!document.getElementById('addItemModal').classList.contains('hidden')) {
+          confirmAddNewItem();
+        }
+      }
+    });
+
+    // Initialize Application
+    window.addEventListener('DOMContentLoaded', () => {
+      loadState();
+      renderAll();
+    });
+  </script>
+</body>
+</html>
